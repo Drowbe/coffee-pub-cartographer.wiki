@@ -1,0 +1,16 @@
+### Getting started
+- [Home](Home)
+- [Known issues](known-issues)
+
+### User guides
+- [Getting started](userguide-getting-started)
+- [Sketching](userguide-sketching)
+- [Mapping](userguide-mapping)
+- [Marking up maps](userguide-marking-up-maps)
+- [Map kinds](userguide-map-kinds)
+- [Player](userguide-player)
+- [GM](userguide-gm)
+- [Settings](userguide-settings)
+
+### Architecture
+- [Drawing](architecture-drawing)
