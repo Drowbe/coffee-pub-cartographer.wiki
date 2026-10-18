@@ -29,11 +29,15 @@ a corridor they walked without showing them the room beyond the door they never 
 - [For players](userguide-player) -- what you can do and what you cannot.
 - [For GMs](userguide-gm) -- what only you can do.
 - [Settings](userguide-settings) -- every setting, and who it affects.
+- [Scene motion](userguide-scene-motion) -- scrolling parallax layers, spinning and
+  scrolling tiles, and collections that switch a scene's look in one click.
 
 ## Working on it
 
 - [Drawing tool architecture](architecture-drawing) -- how sketches are rendered,
   synchronised across clients, and cleaned up.
+- [Scene motion architecture](architecture-scene-motion) -- the shared clock that
+  keeps every client in step, where the layers draw, and how the window is built.
 - [Known issues](known-issues) -- defects we have not fixed yet.
 
 ## Requirements
