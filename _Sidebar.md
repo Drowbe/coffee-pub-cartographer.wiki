@@ -9,6 +9,7 @@
 - [Marking up maps](userguide-marking-up-maps)
 - [Map kinds](userguide-map-kinds)
 - [Scene motion](userguide-scene-motion)
+- [Routes](userguide-routes)
 - [Player](userguide-player)
 - [GM](userguide-gm)
 - [Settings](userguide-settings)
