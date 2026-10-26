@@ -10,10 +10,12 @@
 - [Map kinds](userguide-map-kinds)
 - [Scene motion](userguide-scene-motion)
 - [Routes](userguide-routes)
+- [Walls](userguide-walls)
 - [Player](userguide-player)
 - [GM](userguide-gm)
 - [Settings](userguide-settings)
 
 ### Architecture
+- [Autowall](architecture-autowall)
 - [Drawing](architecture-drawing)
 - [Scene motion](architecture-scene-motion)
